@@ -1,3 +1,5 @@
+# Home
+
 ## Requirements
 
 *   \[ ] Sign any input.
@@ -10,5 +12,5 @@
     *   \[ ] 1Password
     *   \[ ] Yubico
 *   \[ ] Configurable MCP
-*   \[ ] ~ WASM
-*   \[ ]
+*   \[ ] ~ WASM as in signing and verifying in browser
+*   \[ ] Templating output
